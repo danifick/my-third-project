@@ -6,6 +6,7 @@ const todoClear = document.querySelector(".todo__clear")
 const todoTheme = document.querySelector(".todo__theme-toggle")
 const savedTheme = localStorage.getItem("theme")
 let currentFilter = "all"
+let tasksFilter = []
 
 if (savedTheme === "light") {
   document.body.classList.add("light")
