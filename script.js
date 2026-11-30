@@ -27,7 +27,14 @@ if (event.key === "Enter") {
     newTodo.classList.add("todo__item")
     newTodo.innerHTML = `<span class="todo__checkbox-circle"></span> <p class = "todo__text"> ${todoInput.value} </p> <img class="todo__cross" src="images/icon-cross.svg" alt="">`
     todoList.append(newTodo)
-    todoInput.value = ""
+    const taskObj = {
+      text: todoInput.value.trim() ,
+      completed: false
+    }
+
+    todoTasks.push(taskObj)
+    savedTasks()
+  todoInput.value = ""
   updateItems()
   filterTasks()
 }
