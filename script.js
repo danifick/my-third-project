@@ -42,11 +42,22 @@ if (event.key === "Enter") {
 
 todoList.addEventListener("click" , function(c) {
   if (c.target.classList.contains("todo__cross")) {
+    const taskText = c.target.parentElement.querySelector(".todo__text").textContent.trim()
+    todoTasks = todoTasks.filter(task => task.text !== taskText)
+    savedTasks()
     c.target.parentElement.remove()
   }
 
   if(c.target.classList.contains("todo__checkbox-circle")) {
     c.target.parentElement.classList.toggle("todo__item--completed")
+
+  const taskText = c.target.parentElement.querySelector(".todo__text").textContent.trim()
+  const foundTask = todoTasks.find(task => task.text === taskText)
+
+  if (foundTask) {
+    foundTask.completed = !foundTask.completed
+  }
+  savedTasks()
   }
 
   updateItems()
