@@ -5,6 +5,7 @@ const filterButtons = document.querySelectorAll(".todo__button")
 const todoClear = document.querySelector(".todo__clear")
 const todoTheme = document.querySelector(".todo__theme-toggle")
 const savedTheme = localStorage.getItem("theme")
+const loadedTasks = localStorage.getItem("todoTasks")
 let currentFilter = "all"
 let todoTasks = []
 
@@ -16,6 +17,19 @@ function savedTasks() {
 
 if (savedTheme === "light") {
   document.body.classList.add("light")
+}
+
+if (loadedTasks) {
+  todoTasks = JSON.parse(loadedTasks)
+  todoTasks.forEach(task => {
+   const newTodo = document.createElement("li") 
+   if(task.completed) {
+    newTodo.classList.add("todo__item--completed")
+   }
+    newTodo.classList.add("todo__item")
+    newTodo.innerHTML = `<span class="todo__checkbox-circle"></span> <p class = "todo__text"> ${task.text} </p> <img class="todo__cross" src="images/icon-cross.svg" alt="">`
+    todoList.append(newTodo)
+  })
 }
 
 todoInput.addEventListener("keydown" , function(event) {
