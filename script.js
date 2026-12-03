@@ -111,6 +111,7 @@ const todoCompl = document.querySelectorAll(".todo__item--completed")
 todoCompl.forEach(itemсompl => {
 itemсompl.remove()
 })
+todoTasks = todoTasks.filter(compl => !compl.completed )
 })
 
 updateItems()
