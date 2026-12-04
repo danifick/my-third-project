@@ -30,6 +30,16 @@ if (loadedTasks) {
     newTodo.innerHTML = `<span class="todo__checkbox-circle"></span> <p class = "todo__text"> ${task.text} </p> <img class="todo__cross" src="images/icon-cross.svg" alt="">`
     todoList.append(newTodo)
   })
+} else {
+  todoTasks = [
+    {text: "Complete online JavaScript course" , completed: true},
+    {text: "Jog around the park 3x" , completed: false},
+    {text: "10 minutes meditation" , completed: false},
+    {text: "Read for 1 hour" , completed: false},
+    {text: "Pick up groceries" , completed: false},
+    {text: "Complete Todo App on Frontend Mentor" , completed: false}
+  ]
+  savedTasks()
 }
 
 todoInput.addEventListener("keydown" , function(event) {
@@ -112,6 +122,7 @@ todoCompl.forEach(itemсompl => {
 itemсompl.remove()
 })
 todoTasks = todoTasks.filter(compl => !compl.completed )
+savedTasks()
 })
 
 updateItems()
