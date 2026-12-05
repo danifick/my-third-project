@@ -40,6 +40,15 @@ if (loadedTasks) {
     {text: "Complete Todo App on Frontend Mentor" , completed: false}
   ]
   savedTasks()
+   todoTasks.forEach(task => {
+   const newTodo = document.createElement("li") 
+   if(task.completed) {
+    newTodo.classList.add("todo__item--completed")
+   }
+    newTodo.classList.add("todo__item")
+    newTodo.innerHTML = `<span class="todo__checkbox-circle"></span> <p class = "todo__text"> ${task.text} </p> <img class="todo__cross" src="images/icon-cross.svg" alt="">`
+    todoList.append(newTodo)
+  })
 }
 
 todoInput.addEventListener("keydown" , function(event) {
