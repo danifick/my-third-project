@@ -322,3 +322,9 @@ body.light .todo__input::placeholder {
 body.light .todo__button:not(.todo__button--active):hover, body.light .todo__clear:hover {
     color: hsl(235, 21%, 11%);
 }
+
+@media (max-width: 576px) {
+    .todo__container {
+     padding: 0 24px;   
+    }
+}
