@@ -327,4 +327,30 @@ body.light .todo__button:not(.todo__button--active):hover, body.light .todo__cle
     .todo__container {
      padding: 0 24px;   
     }
+
+    .todo__list-wrapper {
+        position: relative;
+        margin-bottom: 100px;
+    }
+
+    .todo__buttons {
+        position: absolute;
+        left: 0;
+        width: 100%;
+        justify-content: center;
+        bottom: -60px;
+        background-color: hsl(235, 24%, 19%);
+        padding: 15px 0px;
+        border-radius: 5px;
+        box-shadow: 0 35px 50px -15px rgba(0, 0, 0, 0.5);
+        
+    }
+
+    body.light .todo__buttons {
+        background-color: #fff;
+        box-shadow: 0 35px 50px -15px rgba(0, 0, 0, 0.15);
+        
+    }
+
+
 }
