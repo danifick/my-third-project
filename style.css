@@ -352,5 +352,13 @@ body.light .todo__button:not(.todo__button--active):hover, body.light .todo__cle
         
     }
 
+    .img__wrapper {
+         background-image: url('images/bg-mobile-dark.jpg');
+    }
+
+    body.light .img__wrapper {
+         background-image: url('images/bg-mobile-light.jpg');
+    }
+
 
 }
