@@ -326,6 +326,7 @@ body.light .todo__button:not(.todo__button--active):hover, body.light .todo__cle
 @media (max-width: 576px) {
     .todo__container {
      padding: 0 24px;   
+    margin-top: -150px;
     }
 
     .todo__list-wrapper {
@@ -354,6 +355,7 @@ body.light .todo__button:not(.todo__button--active):hover, body.light .todo__cle
 
     .img__wrapper {
          background-image: url('images/bg-mobile-dark.jpg');
+         height: 200px;
     }
 
     body.light .img__wrapper {
