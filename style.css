@@ -362,5 +362,10 @@ body.light .todo__button:not(.todo__button--active):hover, body.light .todo__cle
          background-image: url('images/bg-mobile-light.jpg');
     }
 
+    .todo__title {
+        font-size: 28px;
+        letter-spacing: 10px;
+    }
+
 
 }
