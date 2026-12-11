@@ -367,5 +367,14 @@ body.light .todo__button:not(.todo__button--active):hover, body.light .todo__cle
         letter-spacing: 10px;
     }
 
+    .todo__theme-toggle {
+        width: 22px;
+        height: 22px;
+    }
+
+    .todo__cross {
+        opacity: 1;
+    }
+
 
 }
