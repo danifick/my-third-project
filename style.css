@@ -374,6 +374,8 @@ body.light .todo__button:not(.todo__button--active):hover, body.light .todo__cle
 
     .todo__cross {
         opacity: 1;
+        width: 15px;
+        height: 15px;
     }
 
 
