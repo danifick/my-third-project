@@ -185,6 +185,7 @@ body {
     font-size: 17px;
     font-weight: 400;
     color: hsl(234, 39%, 85%);
+    word-break: break-word;
     
 }
 
