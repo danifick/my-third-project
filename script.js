@@ -127,8 +127,8 @@ function filterTasks () {
 
 todoClear.addEventListener("click" , function() {
 const todoCompl = document.querySelectorAll(".todo__item--completed")
-todoCompl.forEach(itemсompl => {
-itemсompl.remove()
+todoCompl.forEach(itemCompl => {
+itemCompl.remove()
 })
 todoTasks = todoTasks.filter(compl => !compl.completed )
 savedTasks()
