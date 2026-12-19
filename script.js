@@ -148,7 +148,7 @@ document.body.classList.toggle("light")
 })
 
 function updateItems() {
-const allItmes = document.querySelectorAll(".todo__item").length
+const allItems = document.querySelectorAll(".todo__item").length
 const complItems = document.querySelectorAll(".todo__item--completed").length
-todoCount.innerHTML = allItmes - complItems + " items left "
+todoCount.textContent = allItems - complItems + " items left "
 }
