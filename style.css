@@ -380,6 +380,13 @@ body.light .todo__button:not(.todo__button--active):hover, body.light .todo__cle
         height: 15px;
     }
 
+    .todo__item {
+        padding: 20px 14px;
+    }
+
+    .todo__text {
+        font-size: 13px;
+    }
   
 
   
