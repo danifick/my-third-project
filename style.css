@@ -123,7 +123,7 @@ body {
 .todo__item {
     display: flex;
     align-items: center;
-    padding: 20px 24px;
+    padding: 22px 24px;
     gap: 12px;
     border-bottom: 1px solid hsl(237, 14%, 26%);
     min-height: 64px;
@@ -381,11 +381,11 @@ body.light .todo__button:not(.todo__button--active):hover, body.light .todo__cle
     }
 
     .todo__item {
-        padding: 20px 14px;
+        padding: 20px 18px;
     }
 
     .todo__text {
-        font-size: 13px;
+        font-size: 12px;
     }
   
 
