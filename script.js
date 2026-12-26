@@ -132,6 +132,7 @@ itemCompl.remove()
 })
 todoTasks = todoTasks.filter(compl => !compl.completed )
 savedTasks()
+updateItems()
 })
 
 updateItems()

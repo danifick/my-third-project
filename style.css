@@ -213,12 +213,7 @@ background-clip: padding-box, border-box;
 background-origin: padding-box, border-box;
 }
 
-.todo__subtitle {
-    font-size: 14px;
-    font-weight: 400;
-    color: hsl(235, 16%, 43%);
-    text-align: center;
-}
+
 
 
 .todo__item--completed .todo__checkbox-circle {
